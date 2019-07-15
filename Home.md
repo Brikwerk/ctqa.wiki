@@ -8,11 +8,11 @@ Other Features Include:
 + Configurable, automated Homogeneity tests
 + Dynamic bounds for homogeneity values
 + Daily and weekly reports on tracked machines
-+ Warning notifications when a machine is predicted to drift out of bounds)
++ Warning notifications when a machine is predicted to drift out of bounds
 + Failure Notifications when a machine has drifted out of bounds
 
 ## Getting Started
 
 + [Installation](https://github.com/Brikwerk/ctqa/wiki/Installation)
-+ [Removing a Data Point](https://github.com/Brikwerk/ctqa/wiki/Removing-a-Data-Point
++ [Removing a Data Point](https://github.com/Brikwerk/ctqa/wiki/Removing-a-Data-Point)
 + [Setting up Notifications](https://github.com/Brikwerk/ctqa/wiki/Setting-Up-Notifications)
