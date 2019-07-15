@@ -10,3 +10,9 @@ Other Features Include:
 + Daily and weekly reports on tracked machines
 + Warning notifications when a machine is predicted to drift out of bounds
 + Failure Notifications when a machine has drifted out of bounds
+
+## Getting Started
+
++ [Installation]()
++ [Removing a Data Point]()
++ [Setting up Notifications]()
