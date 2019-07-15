@@ -8,7 +8,7 @@ Other Features Include:
 + Configurable, automated Homogeneity tests
 + Dynamic bounds for homogeneity values
 + Daily and weekly reports on tracked machines
-+ Warning notifications when a machine is predicted to drift out of bounds
++ Warning notifications when a machine is predicted to drift out of bounds)
 + Failure Notifications when a machine has drifted out of bounds
 
 ## Getting Started
