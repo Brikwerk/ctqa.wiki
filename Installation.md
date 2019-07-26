@@ -29,12 +29,14 @@
     The next couple options are only configured if you choose Orthance as your source (which is recommended):
 
     - **Orthanc Rest Address:** The web address for the Orthanc server instance. This utility does not currently support Orthanc endpoints with a login.
-    - **Last Image Number:** The number corresponding to the last image audited by CTQA. This is used to keep track of new images added to the Orthanc server instance. This number can be reduced and a manual audit run to re-audit older images. Please increase this numebr to match the latest value in Orthanc if you do not wish to audit older images. The last image number can be found by entering the Orthanc web address with "/changes?since=last" added to the end. Example:
+    - **Last Image Number:** The number corresponding to the last image audited by CTQA. This is used to keep track of new images added to the Orthanc server instance. This number can be reduced and a manual audit run to re-audit older images. Please increase this number to match the latest value in Orthanc if you do not wish to audit older images. The last image number can be found by entering the Orthanc web address with "/changes?since=last" added to the end.
+    
+      Example:
 
       ```
       http://192.168.1.121:8042/changes?since=last
       ```
-      Which will load some similar to this:
+      Will load something similar to this:
 
       ```
       {
