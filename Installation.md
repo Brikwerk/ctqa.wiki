@@ -11,7 +11,7 @@
 
 1. Please download the latest compatible release distribution from [here](https://github.com/Brikwerk/ctqa/releases/latest)
 
-2. Extract the executable to a sensible location (CTQA will run from where you extract it). Please keep in mind extra files and folders will be created when the executable is run! There should be two extracted sitting in the directory of your choice (CTQA.exe and CTQA-Install.pdf).
+2. Extract the executable to a sensible location (CTQA will run from where you extract it). Please keep in mind extra files and folders will be created when the executable is run! There should be two extracted files sitting in the directory of your choice (CTQA.exe and CTQA-Install.pdf).
 
 3. Run the executable (CTQA.exe). Click "Yes" to the first time setup prompt. If you plan on manually setting up the utility later, you can skip this and the following next few steps.
 
@@ -23,10 +23,27 @@
 4. The CTQA options panel should pop up as the beginning of the first run setup. The options available are:
     - **Source**: Where CTQA searches for images. Two options are available to choose: Orthanc and Test. The Orthanc option pulls images from an Orthanc Server instance while Test pulls images from an internal testing set.
     - **Days to Forecast:** How many days into the future CTQA will predict to check if a machine is drifting out of set bounds.
-    - **Days to Graph (Daily):** How many days to graph on reports generated from the daily audit.
-    - **Dailys to Graph (Weekly)** How many days to graph on reports generated from the weekly audit.
-    - **(Orthanc Specific Option) Orthanc Rest Address:** The web address for the Orthanc server instance. This utility does not currently support Orthanc endpoints with a login.
-    - **(Orthanc Specific Option) Last Image Number:** The number corresponding to the last image audited by CTQA. This is used to keep track of new images added to the Orthanc server instance. This number can be reduced and a manual audit run to re-audit older images.
+    - **Days to Graph (Daily):** How many days to graph on reports generated from the daily audit. The overall timeframe of a daily report is calculated from two dates: Start of Timeframe = [Date of Report Generation] - [Days to Graph (Daily)], End of Range = [Date of Report Generation] + [Days to Forecast]
+    - **Days to Graph (Weekly)** How many days to graph on reports generated from the weekly audit. The overall timeframe of a daily report is calculated from two dates: Start of Timeframe = [Date of Report Generation] - [Days to Graph (Weekly)], End of Range = [Date of Report Generation] + [Days to Forecast]
+
+    The next couple options are only configured if you choose Orthance as your source (which is recommended):
+
+    - **Orthanc Rest Address:** The web address for the Orthanc server instance. This utility does not currently support Orthanc endpoints with a login.
+    - **Last Image Number:** The number corresponding to the last image audited by CTQA. This is used to keep track of new images added to the Orthanc server instance. This number can be reduced and a manual audit run to re-audit older images. Please increase this numebr to match the latest value in Orthanc if you do not wish to audit older images. The last image number can be found by entering the Orthanc web address with "/changes?since=last" added to the end. Example:
+
+      ```
+      http://192.168.1.121:8042/changes?since=last
+      ```
+      Which will load some similar to this:
+
+      ```
+      {
+        "Changes" : [],
+        "Done" : true,
+        "Last" : 888
+      }
+      ```
+      In the above example, the "Last Image Number" would be 888.
 
     It's recommended that you choose the "Orthanc" option from the sources list and enter the Orthanc web address into the Orthanc REST address entry box. The address should include an "http://" or an "https://" and will usually end with a port (Orthanc's default is port 8042, as seen in the example picture below).
 
@@ -43,7 +60,7 @@
 
     To auto find all machine profiles, CTQA will need to download all images from the selected Orthanc Instance. A popup should appear asking to confirm the download. Please pay attention to the download size and **ensure you have enough space on your machine to download.**
 
-    If you do not have enough space to download all images, proceed to step 5b to manually enter machine configuration settings.
+    If you do not have enough space to download all images, proceed to step 5b to manually enter machine configuration settings. You'll also need to bump the "Last Image Number" setting previously configured in step 4. If left at 0, CTQA will download all images.
 
 <p align="center">
   <a href="" rel="noopener">
@@ -102,9 +119,9 @@
 
 7. The main GUI for CTQA should now be open (pictured below). In the future, launching the application with the executable will now open this interface.
 
-    If the Orthance server you're using has images ready to be audited, please click the "Manual Audit" button (second image below) located in the top right area of the utility. This will initiate an audit and, if everything is setup correctly, generate the appropriate reports.
+    If the Orthanc server you're using has images ready to be audited, please click the "Manual Audit" button (second image below) located in the top right area of the utility. This will initiate an audit and, if everything is setup correctly, generate the appropriate reports.
 
-    If everything executed correctly, reports should be available to view under the "Reports" section. Double click any of the reports to open them. An example is pictured in the third image below.
+    If everything executes successfully, reports should be available to view under the "Reports" section. Double click any of the reports to open them. An example is pictured in the third image below.
 
 <p align="center">
   <a href="" rel="noopener">
@@ -132,7 +149,7 @@
 
 9. Finally, we'll check if the two tasks were installed. 
 
-    Please search for and open "Task Scheduler". Once Task scheduler has opened, please confirm that the tasks "CTQA" and "CTQA-Weekly" exist.
+    Please search for and open "Task Scheduler". Once Task scheduler has opened, please confirm that the tasks "CTQA" and "CTQA-Weekly" exist. You'll likely need to click on the "Task Scheduler Library" menu item located within the left sidebar of Task Scheduler.
 
     If both exist, you've successfully installed CTQA!
 
