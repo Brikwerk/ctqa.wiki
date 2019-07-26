@@ -164,3 +164,9 @@
   <a href="" rel="noopener">
  <img src="https://i.imgur.com/QO1R1QM.png" alt="CTQA Installation Task Scheduler"></a>
 </p>
+
+## Next Steps
+
+- Check out the section on "Setting up Notification" to get automated reports and notifications sent to you through your method of choice.
+
+- Review how to remove a data point in the "Removing a Data Point" section.
