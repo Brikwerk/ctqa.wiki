@@ -6,6 +6,7 @@
   + Windows Server 2008 R2 or higher (32 or 64 bit)
 
   **Note:** If a version of Windows Server is used, "Desktop Experience" must be available to allow for usage of OpenCV.
++ Images used for audits must *not* have a birth date within the DICOM tags
 
 ## Installing
 
