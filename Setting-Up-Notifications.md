@@ -2,7 +2,7 @@
 + [Introduction](#introduction)
 + [Setting Up Email-based Reporting](#email_reporting)
   + [Adding an Email Account to Send Reports/Notifications](#adding_email)
-  + [Adding Report/Notification Email Recipients](adding_recipients)
+  + [Adding Report/Notification Email Recipients](#adding_recipients)
 + [Custom Notifications](#custom_notifications)
   + [Adding Paths to CTQA Hooks](#adding_paths)
   + [Information Emitted by Each Hook](#hook_info)
