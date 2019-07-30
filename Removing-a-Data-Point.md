@@ -15,6 +15,8 @@ The next few steps detail how to remove the outlier point from Orthanc, CTQA, an
 
 In the instructions below, we will remove a point recorded on May 15 by ctbay66 at the institution, Test Hospital.
 
+**You can skip steps 1-3 if you intend on keeping the outlier scan in your Orthanc instance. Steps 4-7 will simply remove the audit data from CTQA and clear the outlying point(s) from your report(s)**
+
 1. The process of data removal begins by deleting the undesirable results from Orthanc. Please open a web browser of your choice and access the Orthanc web interface. The address for the web interface defaults to the IP of the server with the port 8042 (Eg: "192.168.1.121:8042", as seen in the photo below).
 
     Once the page has loaded in, please click on either the "All Patients" button or the "All Studies" button (whichever is easiest to find the undesirable scan). Typically, the "All Studies" view is the quickest method for finding the undesirable scan.
