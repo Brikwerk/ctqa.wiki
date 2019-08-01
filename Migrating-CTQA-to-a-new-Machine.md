@@ -8,7 +8,7 @@
     ```
     "LastPACSDateChecked": false,
     "ReportLocation": "C:\\\\CTQA\\\\reports", <--- CHANGE THIS VALUE
-    "ServicesInstalled": true,
+    "ServicesInstalled": false,
     "WarningHook": "",
     ```
 
@@ -16,7 +16,7 @@
     ```
     "LastPACSDateChecked": false,
     "ReportLocation": "", <--- CHANGED VALUE
-    "ServicesInstalled": true,
+    "ServicesInstalled": false,
     "WarningHook": "",
     ```
 
