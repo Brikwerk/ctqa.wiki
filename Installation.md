@@ -46,7 +46,7 @@
         "Last" : 888
       }
       ```
-      In the above example, the "Last Image Number" would be 888.
+      In the above example, the "Last Image Number" would be 888. You might have to scroll down a list of changes to see the "last" value.
 
     It's recommended that you choose the "Orthanc" option from the sources list and enter the Orthanc web address into the Orthanc REST address entry box. The address should include an "http://" or an "https://" and will usually end with a port (Orthanc's default is port 8042, as seen in the example picture below).
 
